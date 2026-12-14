@@ -18,6 +18,7 @@ Levothyroxine is one of the most prescribed drugs worldwide. A substantial share
 | [nhanes-ft3ft4-symptoms](https://github.com/abbassialae-bit/nhanes-ft3ft4-symptoms) | NHANES 2007–2012 | Does a low FT3/FT4 ratio explain residual symptoms under levothyroxine? |
 | [nhanes-levothyroxine-diet](https://github.com/abbassialae-bit/nhanes-levothyroxine-diet) | NHANES 2007–2012 | Is the higher body weight of levothyroxine users explained by diet? |
 | [meps-levothyroxine-burden](https://github.com/abbassialae-bit/meps-levothyroxine-burden) | MEPS 2021–2023 | What do levothyroxine users cost the US health system, and why? |
+| [nhanes-levothyroxine-activity](https://github.com/abbassialae-bit/nhanes-levothyroxine-activity) | NHANES 2007–2012 | Does lower physical activity explain the higher body weight of levothyroxine users? |
 
 All analyses are preliminary, reproducible from public data, and state their limitations.
 
@@ -31,4 +32,4 @@ All analyses are preliminary, reproducible from public data, and state their lim
 **Methods:** survey-weighted regression (NHANES, MEPS), observational cohorts, clinical trial data management and monitoring · R (survey), Python
 
 **Languages:** Arabic, Berber, French, English
-[README (2).md](https://github.com/user-attachments/files/36329118/README.2.md)
+E (3).md…]()
