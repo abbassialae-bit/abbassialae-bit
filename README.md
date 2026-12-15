@@ -1,4 +1,4 @@
-## Alae Abbassi
+## Alae-Eddine Abbassi
 
 Epidemiologist and senior clinical research associate, based in Lyon, France.
 
@@ -9,6 +9,10 @@ I work at the interface of clinical research and population epidemiology. After 
 **Why do some patients treated for hypothyroidism remain symptomatic despite a normal TSH?**
 
 Levothyroxine is one of the most prescribed drugs worldwide. A substantial share of treated patients report persistent fatigue, low mood and cognitive complaints even when their thyroid tests are in range. I use public population data to describe this burden and to test candidate explanations, as groundwork for a prospective study with repeated, real-time symptom measurement (ecological momentary assessment).
+### Preprint
+
+Abbassi AE. *Persistent burden among US adults treated with levothyroxine: health-related quality of life, health care use and expenditures in a nationally representative survey (MEPS 2021-2023).* Zenodo, 2026. [doi:10.5281/zenodo.25233956](https://doi.org/10.5281/zenodo.25233956)
+
 ### Analyses
 
 | Repository | Data | Question |
@@ -32,4 +36,3 @@ All analyses are preliminary, reproducible from public data, and state their lim
 **Methods:** survey-weighted regression (NHANES, MEPS), observational cohorts, clinical trial data management and monitoring · R (survey), Python
 
 **Languages:** Arabic, Berber, French, English
-E (3).md…]()
