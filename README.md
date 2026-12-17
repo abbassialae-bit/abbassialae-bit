@@ -2,7 +2,7 @@
 
 Epidemiologist and senior clinical research associate, based in Lyon, France.
 
-I work at the interface of clinical research and population epidemiology. After ten years in oncology clinical trials (Institut Gustave Roussy, AP-HP, ICON), including early-phase studies and multicentre international trials, I am now preparing a PhD in chronic disease epidemiology.
+I work at the interface of clinical research and population epidemiology. After seven years in clinical research, mainly in oncology (Gustave Roussy, AP-HP, ICON), including early-phase studies and international multicentre trials, I am now preparing a PhD in cancer and chronic disease epidemiology.
 
 ### Research question
 
